@@ -1,0 +1,79 @@
+{
+    "drive1": {
+        "Burgers": [
+            {
+                "name": "",
+                "desc": "Juicy, flavorful burgers made with fresh, never-frozen meat",
+                "price": ""
+            },
+            {
+                "name": "Busy Burger",
+                "desc": "Cheese, Grilled onions and Busy Sauce",
+                "price": "$6.49"
+            },
+            {
+                "name": "Gyro Burger",
+                "desc": "Cheese, Gyro meat with lettuce, tomato, onions and tzatziki sauce",
+                "price": "$7.99"
+            },
+            {
+                "name": "Cheeseburger",
+                "desc": "",
+                "price": "$6.49"
+            },
+            {
+                "name": "Hamburger",
+                "desc": "",
+                "price": "$5.99"
+            }
+        ],
+        
+        "Gyros": [
+            {
+                "name": "Gyro Sandwich",
+                "desc": "Gyro meat with tomato, onions and tzatziki sauce",
+                "price": "$7.49"
+            },
+            {
+                "name": "Spicy Gyro",
+                "desc": "Gyro meat with giardinera peppers, tomato, onions and tzatziki sauce",
+                "price": "$7.99"
+            },
+            {
+                "name": "Chicken Gyro",
+                "desc": "Grilled chicken with tomato, onions and tzatziki sauce",
+                "price": "$7.49"
+            }
+        ]
+    },
+    
+    "drive1/2": {
+        
+       
+       
+        
+        "Deluxe Crispy Chicken": [
+            {
+                "name": "",
+                "desc": "Golden fried chicken with lettuce, tomato, and busy sauce",
+                "price": "$6.99"
+            }
+        ],
+        
+        "Soda": [
+            {
+                "name": "Pepsi products",
+                "desc": "Pepsi - Diet Pepsi - Mountain Dew - Sierra Mist - Mug Root Beer- Dr Pepper - orange crush- Lemonade",
+                "price": "$2.99"
+            }
+            
+        ],
+        "Shakes": [
+            {
+                "name": "Oreo - strawberry - chocolate - vanilla",
+                "desc": "creamy shakes made with real ice cream",
+                "price": "$4.99"
+            }
+        ]
+    }
+}
